@@ -1,0 +1,94 @@
+.editor-header {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tab.active {
+  border-bottom: 2px solid #000;
+}
+
+
+
+.editor-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f0f0f0;
+}
+
+.ProseMirror {
+  width: 794px; /* A4 width in px at 96dpi */
+  min-height: 1123px; /* A4 height in px at 96dpi */
+  background: white;
+  padding: 96px 80px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  outline: none;
+  position: relative;
+  user-select: text;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+  .ProseMirror {
+    box-shadow: none;
+    page-break-after: always;
+  }
+}
+
+.editor-wrapper {
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+.toolbar {
+  margin-bottom: 20px;
+}
+
+.editor-container {
+  display: flex;
+  justify-content: center;
+}
+
+.ProseMirror {
+  width: 794px; /* A4 width */
+  min-height: 1123px;
+  padding: 96px 80px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  outline: none;
+  position: relative;
+}
+
+/* Manual Page Break via HR */
+hr {
+  border: none;
+  height: 1px;
+  background: transparent;
+  page-break-after: always;
+}
+
+/* Optional: Styling for print */
+@media print {
+  body {
+    background: white;
+  }
+
+  .ProseMirror {
+    box-shadow: none;
+    page-break-after: always;
+  }
+}
+
